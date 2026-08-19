@@ -1,10 +1,10 @@
-# Samuel Adeniyi — Data Analytics Portfolio
+# Adeniyi Samuel  — Data Analytics Portfolio
 
 > Data Analyst | Recovery Analytics | Business Intelligence | SQL | Power BI | Excel | Python
 
 Welcome to my data analytics portfolio. This repository brings together projects focused on turning raw operational, commercial, and public datasets into actionable business insights.
 
-## About Me
+## 🚀 About Me
 
 I am a data-focused professional with experience applying analytics to recovery operations, portfolio risk, performance management, retail/e-commerce data, and business intelligence.
 
@@ -22,7 +22,7 @@ My work combines **SQL, Excel, Power BI, DAX, Power Query and Python** to clean 
 | Business Analytics | Portfolio risk, recovery performance, revenue analysis |
 | Reporting | Management reporting, performance tracking, recommendations |
 
-## Featured Projects
+## 📌 Featured Projects
 
 ### 1. Trendthreads E-commerce Sales Analysis
 **Business question:** How has revenue changed from 2020–2025, and what actions can improve future performance?
@@ -54,7 +54,7 @@ My work combines **SQL, Excel, Power BI, DAX, Power Query and Python** to clean 
 
 [View Project](./projects/recovery-operations)
 
-> Note: Any real operational/customer data should be anonymized before publication.
+``` > Note: Any real operational/customer data should be anonymized before publication. ```
 
 ### 3. Fashion Retailer Analytics
 **Business question:** What products, customers and transaction patterns drive retail performance?
@@ -161,7 +161,7 @@ Recommendations
 - SQL-based reporting
 - Ability to translate data into practical recommendations
 
-## Contact
+## 📬 Contact
 
 **Samuel Adeniyi**
 
@@ -169,7 +169,7 @@ GitHub: `github.com/YOUR-USERNAME`
 
 LinkedIn: `linkedin.com/in/YOUR-LINKEDIN`
 
-Email: `YOUR-EMAIL`
+Email: `adeniyisamuel1999@gmail.com`
 
 ---
 
